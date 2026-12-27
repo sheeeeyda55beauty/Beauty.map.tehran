@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="تاپ‌تن تهران؛ راهنمای معرفی و جست‌وجوی کسب‌وکارهای تهران">
+<meta name="theme-color" content="#101d35">
+<title>تاپ‌تن تهران | راهنمای مشاغل تهران</title>
+<style>
+:root{--navy:#101d35;--navy2:#1a2d4c;--gold:#e7bd69;--cream:#f7f5f0;--ink:#182235;--muted:#687386;--line:#e7e9ee;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:white;border-bottom:1px solid #ffffff1c}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900}.logo{width:45px;height:45px;border-radius:14px;background:linear-gradient(145deg,#f5d58e,#c58e37);display:grid;place-items:center;color:#14213a;font-size:19px;box-shadow:0 5px 18px #0003}
+.brand small{display:block;color:#d5dbe5;font-size:11px;font-weight:400;margin-top:-4px}
+nav{display:flex;gap:24px;font-size:13px;color:#e5e9f0}nav a:hover{color:var(--gold)}
+.nav-cta{background:var(--gold);color:#17233a;padding:9px 16px;border-radius:10px;font-weight:bold;font-size:13px}
+.hero{background:radial-gradient(ellipse at 80% 15%,#314d70 0,transparent 38%),linear-gradient(120deg,#101d35,#1b3556);color:#fff;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;left:-70px;bottom:-180px;width:420px;height:420px;border:1px solid #ffffff17;border-radius:50%;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+.hero-inner{padding:76px 0 68px;position:relative;z-index:1;max-width:760px}
+.eyebrow{color:var(--gold);font-size:13px;font-weight:bold;letter-spacing:.4px}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.35;margin:13px 0 12px}
+.hero p{color:#d7dfeb;font-size:16px;max-width:620px;margin:0 0 28px}
+.search{display:flex;max-width:650px;background:#fff;padding:7px;border-radius:14px;box-shadow:0 15px 40px #0003}
+.search input{border:0;outline:0;flex:1;min-width:0;padding:12px 14px;font:inherit;font-size:14px;color:#182235}
+.search button{border:0;background:var(--gold);color:#17233a;border-radius:10px;padding:0 23px;font:inherit;font-weight:bold;cursor:pointer}
+.hero-note{font-size:12px!important;color:#b9c6d8!important;margin:14px 0 0!important}
+.stats{display:flex;gap:34px;margin-top:30px;color:#e8edf5;font-size:12px}.stats b{display:block;color:var(--gold);font-size:20px}
+main{padding:42px 0 70px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}
+h2{font-size:23px;margin:0;color:var(--navy)}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;align-items:center;gap:13px;transition:.2s;min-height:94px}
+.cat:hover{transform:translateY(-3px);border-color:#d7b66f;box-shadow:0 10px 24px #17233a0d}
+.ico{width:48px;height:48px;border-radius:14px;background:#f5f0e5;display:grid;place-items:center;font-size:24px;flex:none}
+.cat strong{display:block;font-size:14px}.cat small{color:var(--muted);font-size:11px}
+.promo{margin:38px 0;background:linear-gradient(110deg,#1a2d4c,#263f61);border-radius:20px;padding:27px 30px;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.promo h2{color:white;font-size:21px}.promo p{color:#d6dfeb;font-size:13px;margin:6px 0 0}.promo a{background:var(--gold);color:#17233a;border-radius:10px;padding:11px 17px;font-size:13px;font-weight:bold;white-space:nowrap}
+.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.pick{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pick-art{height:120px;display:grid;place-items:center;font-size:42px;background:linear-gradient(135deg,#e9dfca,#f6f1e7)}
+.pick:nth-child(2) .pick-art{background:linear-gradient(135deg,#dce7ec,#eef3f4)}
+.pick:nth-child(3) .pick-art{background:linear-gradient(135deg,#e8e0ee,#f4eff6)}
+.pick-body{padding:16px}.tag{font-size:10px;color:#8b6a2d;background:#f7f0e2;padding:4px 8px;border-radius:20px}
+.pick h3{font-size:15px;margin:11px 0 5px}.pick p{font-size:12px;color:var(--muted);margin:0}
+.notice{background:#fff;border:1px dashed #d6c18f;padding:17px;border-radius:14px;color:#626d7d;font-size:12px;margin-top:18px}
+footer{background:#0d1729;color:#d8deea;padding:30px 0;font-size:12px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--gold)}
+@media(max-width:760px){nav{display:none}.hero-inner{padding:55px 0}.categories{grid-template-columns:repeat(2,1fr)}.picks{grid-template-columns:1fr}.promo{align-items:flex-start;flex-direction:column}.stats{gap:20px}.section-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){.categories{grid-template-columns:1fr}.search button{padding:0 14px}.nav-cta{font-size:11px;padding:8px 10px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#">
+   <span class="logo">۱۰</span>
+   <span>TOP 10 TEHRAN<small>تاپ‌تن تهران | راهنمای مشاغل</small></span>
+  </a>
+  <nav><a href="#categories">دسته‌بندی مشاغل</a><a href="#daily">معرفی‌های روز</a><a href="#advertise">تبلیغات</a></nav>
+  <a class="nav-cta" href="#advertise">معرفی کسب‌وکار من</a>
+ </div>
+</header>
+<section class="hero">
+ <div class="wrap hero-inner">
+  <div class="eyebrow">راهنمای انتخاب‌های تهران</div>
+  <h1>هر روز، ۱۰ انتخاب<br>برای شناخت بهتر تهران</h1>
+  <p>کسب‌وکارهای تهران را در دسته‌بندی‌های مختلف پیدا کن؛ از زیبایی و سلامت تا خوراک، آموزش، خرید و خدمات.</p>
+  <form class="search" onsubmit="event.preventDefault();searchItems()">
+   <input id="q" type="search" placeholder="دنبال چه کسب‌وکاری هستی؟ مثلاً رستوران، پزشک، سالن زیبایی">
+   <button type="submit">جست‌وجو</button>
+  </form>
+  <p class="hero-note" id="searchMsg">جست‌وجو در دسته‌بندی‌های سایت</p>
+  <div class="stats"><span><b>۱۰</b>معرفی روزانه</span><span><b>تهران</b>محدوده فعالیت</span><span><b>همه مشاغل</b>دسته‌بندی متنوع</span></div>
+ </div>
+</section>
+<main class="wrap">
+ <section id="categories">
+  <div class="section-head"><div><h2>دسته‌بندی مشاغل</h2><p>برای شروع، حوزه موردنظرت را انتخاب کن.</p></div></div>
+  <div class="categories" id="catGrid">
+   <a class="cat" href="#daily" data-key="زیبایی آرایش سالن مو ناخن"><span class="ico">✦</span><span><strong>زیبایی و آرایش</strong><small>سالن، پوست، مو و ناخن</small></span></a>
+   <a class="cat" href="#daily" data-key="پزشکی سلامت درمان دندان"><span class="ico">✚</span><span><strong>پزشکی و سلامت</strong><small>پزشک، درمانگاه و سلامت</small></span></a>
+   <a class="cat" href="#daily" data-key="رستوران کافه غذا"><span class="ico">☕</span><span><strong>رستوران و کافه</strong><small>غذا، نوشیدنی و دورهمی</small></span></a>
+   <a class="cat" href="#daily" data-key="املاک ساختمان مسکن"><span class="ico">⌂</span><span><strong>املاک و ساختمان</strong><small>خرید، فروش و خدمات ملک</small></span></a>
+   <a class="cat" href="#daily" data-key="آموزش کلاس مدرسه هنر"><span class="ico">▤</span><span><strong>آموزش و هنر</strong><small>آموزشگاه و مهارت‌آموزی</small></span></a>
+   <a class="cat" href="#daily" data-key="خودرو ماشین تعمیرگاه"><span class="ico">⚙</span><span><strong>خودرو و تعمیرات</strong><small>فروش، سرویس و تعمیر</small></span></a>
+   <a class="cat" href="#daily" data-key="فروشگاه خرید پوشاک"><span class="ico">▣</span><span><strong>فروشگاه و خرید</strong><small>پوشاک، لوازم و کالا</small></span></a>
+   <a class="cat" href="#daily" data-key="خدمات فنی منزل تاسیسات"><span class="ico">⌁</span><span><strong>خدمات فنی و منزل</strong><small>تعمیرات و خدمات روزمره</small></span></a>
+   <a class="cat" href="#daily" data-key="ورزش باشگاه تناسب اندام"><span class="ico">◉</span><span><strong>ورزش و تفریح</strong><small>باشگاه و سرگرمی</small></span></a>
+   <a class="cat" href="#daily" data-key="حقوق و مالی حسابداری"><span class="ico">▥</span><span><strong>حقوقی و مالی</strong><small>مشاوره و امور مالی</small></span></a>
+   <a class="cat" href="#daily" data-key="عروسی مراسم تشریفات"><span class="ico">❖</span><span><strong>مراسم و تشریفات</strong><small>جشن، عروسی و رویداد</small></span></a>
+   <a class="cat" href="#daily" data-key="حمل و نقل باربری"><span class="ico">➜</span><span><strong>حمل‌ونقل</strong><small>باربری و جابه‌جایی</small></span></a>
+  </div>
+ </section>
+ <section class="promo" id="advertise">
+  <div><h2>صاحب کسب‌وکار هستید؟</h2><p>برای معرفی خدمات و دیده‌شدن در تاپ‌تن تهران با ما در ارتباط باشید.</p></div>
+  <a href="mailto:beauty.map.tehran@gmail.com?subject=%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D9%85%D8%B9%D8%B1%D9%81%DB%8C%20%DA%A9%D8%B3%D8%A8%E2%80%8C%D9%88%DA%A9%D8%A7%D8%B1">درخواست معرفی و تبلیغات</a>
+ </section>
+ <section id="daily">
+  <div class="section-head"><div><h2>معرفی‌های روز</h2><p>بخش آماده برای انتشار ۱۰ کسب‌وکار منتخب هر روز</p></div></div>
+  <div class="picks">
+   <article class="pick"><div class="pick-art">🏙️</div><div class="pick-body"><span class="tag">منتخب روز</span><h3>۱۰ کسب‌وکار منتخب تهران</h3><p>معرفی‌های روزانه پس از بررسی و دریافت اطلاعات کسب‌وکارها در این قسمت قرار می‌گیرند.</p></div></article>
+   <article class="pick"><div class="pick-art">📍</div><div class="pick-body"><span class="tag">معرفی محلی</span><h3>کسب‌وکارهای محله‌های تهران</h3><p>معرفی بر اساس منطقه و محله، همراه با نشانی و راه‌های تماس.</p></div></article>
+   <article class="pick"><div class="pick-art">⭐</div><div class="pick-body"><span class="tag">تبلیغات ویژه</span><h3>فرصت دیده‌شدن کسب‌وکار شما</h3><p>جایگاه معرفی ویژه برای کسب‌وکارهایی که می‌خواهند بیشتر دیده شوند.</p></div></article>
+  </div>
+  <div class="notice">توجه: این نسخه، قالب اولیه و آماده انتشار سایت است. اسامی، رتبه‌بندی‌ها و اطلاعات تماس کسب‌وکارها عمداً ساختگی درج نشده‌اند؛ برای انتشار هر فهرست ۱۰تایی باید اطلاعات واقعی و قابل بررسی اضافه شود.</div>
+ </section>
+</main>
+<footer><div class="wrap foot"><div><strong>TOP 10 TEHRAN</strong><br>راهنمای مشاغل و کسب‌وکارهای تهران</div><div>تماس و همکاری: beauty.map.tehran@gmail.com<br>© تمامی حقوق برای تاپ‌تن تهران محفوظ است.</div></div></footer>
+<script>
+function searchItems(){
+ const q=(document.getElementById('q').value||'').trim().toLowerCase();
+ const cards=[...document.querySelectorAll('.cat')];
+ let count=0;
+ cards.forEach(c=>{const hit=!q || (c.innerText+' '+c.dataset.key).toLowerCase().includes(q);c.style.display=hit?'flex':'none';if(hit)count++;});
+ document.getElementById('searchMsg').textContent=q?(count?count+' دسته مرتبط پیدا شد.':'موردی پیدا نشد؛ عبارت دیگری را امتحان کن.'):'همه دسته‌بندی‌ها نمایش داده می‌شوند.';
+ document.getElementById('categories').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body></html>
